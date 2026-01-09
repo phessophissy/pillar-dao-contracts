@@ -114,49 +114,49 @@ Deploys PillarStakedToken in constructor to provider users with a 1:1 representa
 ### InvalidMinimumStake
 * Fires if: The attempted stake amount does not meet minimum stake requirements.
 * Representation: `InvalidMinimumStake(minimumStakeAmount)`
-  * Provided error arguement will be of type `Integer` and will be the current minimum stake requirement.
+  * Provided error argument will be of type `Integer` and will be the current minimum stake requirement.
 ### InvalidMaximumStake
 * Fires if: The attempted stake amount does not meet maximum stake requirements.
 * Representation: `InvalidMaximumStake(maximumStakeAmount)`
-  * Provided error arguement will be of type `Integer` and will be the current maximum stake limit.
+  * Provided error argument will be of type `Integer` and will be the current maximum stake limit.
 ### InsufficientBalance
 * Fires if: The balance of the user attempting to stake is lower than their attempted stake.
 * Representation: `InsufficientBalance()`
 ### MaximumTotalStakeReached
 * Fires if: The maximum stake limit is reached or would be reached by the attempted stake.
 * Representation: `MaximumTotalStakeReached(totalMaxStake, currentStakedAmount, remainingStakeableAmount, stakerAmount)`
-  * Provided error arguments will be of type `Integer` and will be the current contract maximum stake limit, the current user staked balance, the remaining stakeable balance, the attemped stake amount.
+  * Provided error arguments will be of type `Integer` and will be the current contract maximum stake limit, the current user staked balance, the remaining stakeable balance, the attempted stake amount.
 ### StakeWouldBeGreaterThanMax
 * Fires if: The maximum stake limit of the contract is reached or would be reached by the attempted stake.
 * Representation: `StakeWouldBeGreaterThanMax()`
 ### ProposedMaxStakeTooLow
-* Fires if: The propsed maximum stake limit is lower than the current minimum stake limit.
+* Fires if: The proposed maximum stake limit is lower than the current minimum stake limit.
 * Representation: `ProposedMaxStakeTooLow(currentMin, proposedMax)`
-  * Provided error arguments will be of type `Integer` and will be the current minimum stake limit and the propsed maximum stake limit.
+  * Provided error arguments will be of type `Integer` and will be the current minimum stake limit and the proposed maximum stake limit.
 ### ProposedMinStakeTooHigh
-* Fires if: The propsed minimum stake limit is higher than the current maximum stake limit.
+* Fires if: The proposed minimum stake limit is higher than the current maximum stake limit.
 * Representation: `ProposedMinStakeTooHigh(currentMax, proposedMin)`
-  * Provided error arguments will be of type `Integer` and will be the current maximum stake limit and the propsed minimum stake limit.
+  * Provided error arguments will be of type `Integer` and will be the current maximum stake limit and the proposed minimum stake limit.
 ### OnlyWhenInitialized
-* Fires if: The propsed action is only allowed when contract state is INITIALIZED.
+* Fires if: The proposed action is only allowed when contract state is INITIALIZED.
 * Representation: `OnlyWhenInitialized()`
 ### OnlyWhenStakeable
-* Fires if: The propsed action is only allowed when contract state is STAKEABLE.
+* Fires if: The proposed action is only allowed when contract state is STAKEABLE.
 * Representation: `OnlyWhenStakeable()`
 ### OnlyWhenStaked
-* Fires if: The propsed action is only allowed when contract state is STAKED.
+* Fires if: The proposed action is only allowed when contract state is STAKED.
 * Representation: `OnlyWhenStaked()`
 ### OnlyWhenReadyForUnstake
-* Fires if: The propsed action is only allowed when contract state is READY_FOR_UNSTAKE.
+* Fires if: The proposed action is only allowed when contract state is READY_FOR_UNSTAKE.
 * Representation: `OnlyWhenReadyForUnstake()`
 ### RewardsNotTransferred
 * Fires if: Token rewards allocation is attempted when no reward tokens exist on contract.
 * Representation: `RewardsNotTransferred()`
 ### StakingPeriodPassed
-* Fires if: The alloted staking period has passed.
+* Fires if: The allotted staking period has passed.
 * Representation: `StakingPeriodPassed()`
 ### StakingDurationTooShort
-* Fires if: If attempt to change contract state from STAKABLE to STAKED before alloted staking period has elapsed.
+* Fires if: If attempt to change contract state from STAKABLE to STAKED before allotted staking period has elapsed.
 * Representation: `StakingDurationTooShort()`
 ### StakedDurationTooShort
 * Fires if: The stake period is less than 12 months.
